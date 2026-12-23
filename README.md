@@ -49,7 +49,6 @@ This GitHub is the public showroom: what each system does, which ideas it explor
 | [CRT Protocol](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/ict-smc-strategies/crt-protocol.md) | Candle Range Theory |
 | [SMC Confluence Suite](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/ict-smc-strategies/smc-confluence-suite.md) | Smart money confluence suite |
 | [Auction Market Theory](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/expert-advisors-mt5/auction-market-theory.md) | Auction market theory |
-| [Adaptive Spread Auto Calibrate](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/expert-advisors-mt5/adaptive-spread-auto-calibrate.md) | Self-calibrating spread scalper |
 | [Regime SuperTrend](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/expert-advisors-mt5/regime-supertrend.md) | Regime-filtered SuperTrend |
 | [Psych Daily Stop](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/expert-advisors-mt5/psych-daily-stop.md) | Daily psychological level order |
 | [Local Trade Copier](https://github.com/xauusdbots-coder/trading-software-catalogue/blob/main/products/other-trading-tools/local-trade-copier.md) | Local trade copier |
@@ -60,7 +59,7 @@ This GitHub is the public showroom: what each system does, which ideas it explor
 
 | Section | Documented |
 |---|---:|
-| [MT5 Expert Advisors](https://github.com/xauusdbots-coder/trading-software-catalogue/tree/main/products/expert-advisors-mt5) | 128 |
+| [MT5 Expert Advisors](https://github.com/xauusdbots-coder/trading-software-catalogue/tree/main/products/expert-advisors-mt5) | 124 |
 | [ICT / SMC Strategies](https://github.com/xauusdbots-coder/trading-software-catalogue/tree/main/products/ict-smc-strategies) | 53 |
 | [Indicators](https://github.com/xauusdbots-coder/trading-software-catalogue/tree/main/products/indicators) | 7 |
 | [Scripts](https://github.com/xauusdbots-coder/trading-software-catalogue/tree/main/products/scripts) | 1 |
